@@ -1,3 +1,67 @@
 {
-  "matches": []
+  "matches": [
+    {
+      "id": "match-001",
+      "date": "2026-12-25",
+      "match": "Al Ramtha - Al Wehdat",
+      "prediction": "Over 1.5",
+      "odds": "",
+      "section": "FREE",
+      "status": "Pending"
+    },
+    {
+      "id": "match-002",
+      "date": "2026-12-25",
+      "match": "CA Batna - Beni Thour",
+      "prediction": "Over 1.5",
+      "odds": "",
+      "section": "FREE",
+      "status": "Pending"
+    },
+    {
+      "id": "match-003",
+      "date": "2026-12-26",
+      "match": "Portsmouth - Watford FC",
+      "prediction": "Over 2.5",
+      "odds": "",
+      "section": "FREE",
+      "status": "Pending"
+    },
+    {
+      "id": "match-004",
+      "date": "2026-12-27",
+      "match": "KF Egnatia - FC Dinamo",
+      "prediction": "Over 1.5",
+      "odds": "",
+      "section": "FREE",
+      "status": "Pending"
+    },
+    {
+      "id": "match-005",
+      "date": "2026-12-27",
+      "match": "Sampdoria - Verona",
+      "prediction": "Over 1.5",
+      "odds": "",
+      "section": "FREE",
+      "status": "Pending"
+    },
+    {
+      "id": "match-006",
+      "date": "2026-12-28",
+      "match": "Gil Vicente - Arouca",
+      "prediction": "Over 1.5",
+      "odds": "",
+      "section": "FREE",
+      "status": "Pending"
+    },
+    {
+      "id": "match-007",
+      "date": "2026-12-28",
+      "match": "Weston Super - Truro",
+      "prediction": "Over 1.5",
+      "odds": "",
+      "section": "FREE",
+      "status": "Pending"
+    }
+  ]
 }
